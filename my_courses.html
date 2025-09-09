@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Courses - SSU Sports Hub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eef2f5;
+      color: #333;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .courses-container {
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .course-card {
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    .course-card:hover {
+      transform: translateY(-5px);
+    }
+    .course-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .course-content {
+      padding: 20px;
+    }
+    .course-content h3 {
+      color: #003366;
+      margin-top: 0;
+    }
+    .course-content p {
+      margin: 10px 0;
+    }
+    .progress-bar {
+      background: #ccc;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 10px;
+      margin-top: 10px;
+    }
+    .progress-bar span {
+      display: block;
+      height: 100%;
+      background: #ffd700;
+      width: 0%;
+      transition: width 0.5s ease-in-out;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Sports Courses</h1>
+  <p>Track Your Enrollments & Progress</p>
+</header>
+
+<div class="courses-container">
+
+  <div class="course-card">
+    <img src="https://internationalfootball.academy/wp-content/uploads/Football-Widget-.png" alt="Football Training">
+    <div class="course-content">
+      <h3>Football Training Program</h3>
+      <p>Master dribbling, passing, defense, and game strategies.</p>
+      <div class="progress-bar"><span style="width: 70%;"></span></div>
+      <p>Progress: 70%</p>
+    </div>
+  </div>
+
+  <div class="course-card">
+    <img src="https://media.istockphoto.com/id/1430943421/photo/strong-wellness-couple-doing-kettlebell-weight-exercise-workout-or-training-inside-a-gym.jpg?s=612x612&w=0&k=20&c=IHuoTRHBS_d746rIjfLPFydUY9z8c_tPIexvsyFjXEY=" alt="Strength & Conditioning">
+    <div class="course-content">
+      <h3>Strength & Conditioning</h3>
+      <p>Boost your endurance, speed, and agility with expert-led sessions.</p>
+      <div class="progress-bar"><span style="width: 45%;"></span></div>
+      <p>Progress: 45%</p>
+    </div>
+  </div>
+
+  <div class="course-card">
+    <img src="https://cdn.salla.sa/PnWWn/NT8cABgIfcg1QA5ounyHL0kX8YpSohXDV2qombRd.png" alt="Nutrition and Wellness">
+    <div class="course-content">
+      <h3>Nutrition & Wellness</h3>
+      <p>Learn the essentials of a balanced diet and hydration for peak performance.</p>
+      <div class="progress-bar"><span style="width: 90%;"></span></div>
+      <p>Progress: 90%</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  &copy; 2025 Sri Sri University Sports Hub. All Rights Reserved.
+</footer>
+
+</body>
+</html>

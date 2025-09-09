@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registration - Sri Sri University Sports Hub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      font-family: 'Oswald', sans-serif;
+    }
+    .menu-toggle {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      cursor: pointer;
+      font-size: 24px;
+      color: white;
+    }
+    nav {
+      background-color: #ffd700;
+      position: fixed;
+      left: -250px;
+      top: 0;
+      height: 100%;
+      width: 250px;
+      padding-top: 60px;
+      transition: 0.3s;
+      z-index: 1000;
+    }
+    nav a {
+      color: #003366;
+      display: flex;
+      align-items: center;
+      padding: 15px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      gap: 10px;
+    }
+    nav a:hover {
+      background-color: #ffcc00;
+    }
+    .nav-open {
+      left: 0;
+    }
+    .logo {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      height: 50px;
+    }
+
+    /* Registration Form Styling */
+    .container {
+      max-width: 500px;
+      margin: 40px auto;
+     
+      
+    background-color: #ffd700;
+  padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    .container h2 {
+      text-align: center;
+      color: #003366;
+      font-family: 'Oswald', sans-serif;
+      margin-bottom: 20px;
+    }
+    form label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+      color: #003366;
+    }
+    form input, form select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    form input:focus, form select:focus {
+      outline: none;
+      border-color: #003366;
+      box-shadow: 0 0 5px rgba(0,51,102,0.3);
+    }
+    form input[type="submit"] {
+      background-color: #003366;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      transition: 0.3s;
+    }
+    form input[type="submit"]:hover {
+      background-color: #ffd700;
+      color: #003366;
+    }
+
+    /* Links below form */
+    .form-links {
+      text-align: center;
+      margin-top: 15px;
+    }
+    .form-links a {
+      color: #003366;
+      font-weight: bold;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+    .form-links a:hover {
+      text-decoration: underline;
+      color: #ffd700;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="menu-toggle" onclick="toggleNav()"><i class="fas fa-bars"></i></span>
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b9/Sri_Sri_University_logo.svg/1200px-Sri_Sri_University_logo.svg.png" alt="Sri Sri University Logo" class="logo" />
+    <h1>Sri Sri University Sports Hub</h1>
+    <p>Promoting Excellence in Athletics & Team Spirit</p>
+  </header>
+
+  <nav id="sideNav">
+    <a href="home.html"><i class="fas fa-home"></i> Home</a>
+    <a href="dashboard.html"><i class="fas fa-chart-line"></i> Dashboard</a>
+    <a href="my_courses.html"><i class="fas fa-book"></i> My Courses</a>
+    <a href="registration.html"><i class="fas fa-edit"></i> Registration</a>
+    <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+    <a href="about_us.html"><i class="fas fa-users"></i> About Us</a>
+    <a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a>
+    <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2><i class="fas fa-user-plus"></i> Create Account</h2>
+    <form action="registration1" method="post">
+      <label for="Full_name">Full Name:</label>
+      <input type="text" id="Full_name" name="Full_name" required>
+
+      <label for="Username">Username:</label>
+      <input type="text" id="Username" name="Username" required>
+
+      <label for="Email">Email:</label>
+      <input type="email" id="Email" name="Email" required>
+
+      <label for="phone_number">Phone Number:</label>
+      <input type="tel" id="phone_number" name="Phone_number" required>
+
+      <label for="Password">Password:</label>
+      <input type="password" id="Password" name="Password" required>
+
+      <label for="Gender">Gender:</label>
+      <select id="Gender" name="Gender" required>
+        <option value="">Select gender</option>
+        <option value="F">Female</option>
+        <option value="M">Male</option>
+        <option value="O">Other</option>
+      </select>
+
+      <input type="submit" value="Register">
+    </form>
+
+    <div class="form-links">
+      <a href="login.html"><i class="fas fa-sign-in-alt"></i> Already have an account? Login</a> |
+      <a href="forgot_password.html"><i class="fas fa-unlock-alt"></i> Forgot Password?</a>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Sri Sri University Sports Department. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('sideNav').classList.toggle('nav-open');
+    }
+  </script>
+</body>
+</html>
